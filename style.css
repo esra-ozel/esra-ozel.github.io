@@ -4,3 +4,5 @@ html{scroll-behavior:smooth;scroll-padding-top:80px} .hero{min-height:440px}.dra
 
 /* Navigation floats only after the hero has left the viewport. */
 .sticky{position:fixed;top:0;left:0;right:0;visibility:hidden;opacity:0;pointer-events:none}.sticky.is-visible{visibility:visible;opacity:1;pointer-events:auto}
+
+.grid-menu a,.grid-menu a rect{pointer-events:all;cursor:pointer}.project .photo,.project-info h2{cursor:pointer}.project-open{background:none;color:inherit;border:0;border-bottom:1px solid #777;padding:8px 0;cursor:pointer;font:inherit}.detail-close{float:right;cursor:pointer}#topic-dialog{width:min(850px,90vw);max-height:85vh;overflow:auto}#topic-dialog .photo{margin-top:20px}#topic-dialog p{white-space:pre-line}
